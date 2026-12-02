@@ -4,7 +4,7 @@
 
 Linux syscall tables right inside Emacs, and they work offline.
 
-Look up any syscall on several architectures and ABIs, for almost every kernel release. You get the number, the signature, which register holds each argument, and when it showed up or went away. The package includes data from [api.syscall.sh](https://api.syscall.sh/docs), so it works offline right away.
+Look up any syscall on several architectures and ABIs, for almost every kernel release. You get the number, the signature, which register holds each argument, and when it showed up or went away. The package includes data from [api.syscall.sh](https://api.syscall.sh/docs) (check https://syscall.sh too), so it works offline right away.
 
 ![The detail buffer for openat on x64, with its number, signature, registers, notes and its number on other architectures](https://syscall.sh/emacs/detail.webp)
 
